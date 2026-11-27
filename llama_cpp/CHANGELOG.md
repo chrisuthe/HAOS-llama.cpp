@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.3
+
+- Update llama.cpp to v1.1.0.
+
 ## 0.1.2
 
 - Default to two parallel requests instead of llama.cpp's four. Set **Parallel
