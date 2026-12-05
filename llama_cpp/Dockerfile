@@ -6,7 +6,7 @@
 #
 # The Supervisor no longer passes BUILD_FROM, so the base is named here.
 # scripts/update_llama.py rewrites this line; keep it in this exact shape.
-FROM ghcr.io/ggml-org/llama.cpp:server-vulkan-v1.1.0@sha256:3d21475ecd4383a9649ea21737d07044399d0995490b5ce5c6d89326dc7c7771
+FROM ghcr.io/ggml-org/llama.cpp:server-vulkan-v1.1.1@sha256:ad33cc91a3d9b43b2dcc15beeab85801dfcba30520bd4666133aad5bc0f1cea3
 
 LABEL \
     org.opencontainers.image.title="llama.cpp Home Assistant app" \

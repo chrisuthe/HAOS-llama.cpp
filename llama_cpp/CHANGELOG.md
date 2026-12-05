@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.4
+
+- Update llama.cpp to v1.1.1.
+
 ## 0.1.3
 
 - Update llama.cpp to v1.1.0.
